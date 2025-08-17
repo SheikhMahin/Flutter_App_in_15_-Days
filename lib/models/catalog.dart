@@ -6,7 +6,7 @@ class CatalogModel {
       desc: "Apple iPhone 12 (64GB) - Black",
       price: 799,
       image:
-          "https://adminapi.applegadgetsbd.com/storage/media/large/1533-41338.jpg",
+          "https://i5.walmartimages.com/seo/Walmart-Family-Mobile-Apple-iPhone-12-Mini-64GB-Black-Prepaid-Smartphone-Locked-to-Walmart-Family-Mobile_20fea874-4c06-4d4d-aa0e-2ef3d870532c.ca3e60beed73864b573392f0f388da64.jpeg",
       color: "33505a",
     ),
     Item(
